@@ -12,6 +12,21 @@ Simple in-memory relational database management system (RDBMS) implemented in Ja
 - **CORS Enabled**: Backend is configured to accept requests from frontend applications (e.g., React).
 - **API Documentation**: Integrated Swagger UI for exploring and testing API endpoints.
 
+## React Frontend Integration
+The backend is designed to work seamlessly with a React frontend. You can find the companion frontend application here:
+[Sweet User Management Frontend](https://github.com/R-oxy/user-management-frontend)
+
+### How to Access the Frontend
+1.  **Start the Backend**: Ensure this Spring Boot application is running on `http://localhost:8080`.
+2.  **Setup Frontend**:
+    - Clone the repository: `git clone https://github.com/R-oxy/user-management-frontend`
+    - Navigate to the directory: `cd user-management-frontend`
+    - Install dependencies: `npm install`
+    - Start the dev server: `npm run dev`
+3.  **Access the UI**: Open your browser to the URL displayed in the terminal (typically `http://localhost:5173` or `http://localhost:8081`).
+
+The frontend provides a modern UI using React, TypeScript, and Tailwind CSS to perform CRUD operations on the `users` table via the backend's `/execute` endpoint.
+
 ## Setup & Running
 
 ### For Non-Java Users (Installation)
