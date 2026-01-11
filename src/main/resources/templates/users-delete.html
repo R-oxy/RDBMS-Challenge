@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Delete User</title>
+</head>
+<body>
+    <h1>Delete User</h1>
+    <p>Are you sure you want to delete user with ID <span th:text="${id}"></span>?</p>
+    <form th:action="@{/users/delete}" method="post">
+        <input type="hidden" name="id" th:value="${id}"/>
+        <button type="submit">Yes, Delete</button>
+        <a th:href="@{/users}">Cancel</a>
+    </form>
+</body>
+</html>
